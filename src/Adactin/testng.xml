@@ -1,0 +1,7 @@
+<suite name="Suite1" verbose="1">
+    <test name="Nopackage">
+        <packages>
+            <package name = "Adactin_Test_Cases"></package>
+        </packages>
+    </test>
+</suite>
